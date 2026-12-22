@@ -1,0 +1,31 @@
+[
+  {
+    "id": "preset-karma-hizli",
+    "slug": "karma-hizli-test",
+    "title": "Karma Hızlı Test",
+    "description": "Farklı kategorilerden seçilmiş kısa bir ısınma seti.",
+    "questionCount": 6,
+    "estimatedMinutes": 5,
+    "difficulty": "Karma"
+  },
+  {
+    "id": "preset-tyt",
+    "slug": "tyt-mini-deneme",
+    "title": "TYT Mini Set",
+    "description": "Paragraf, yazım kuralları ve yüzde problemleri odaklı.",
+    "categorySlug": "tyt-yks",
+    "questionCount": 3,
+    "estimatedMinutes": 4,
+    "difficulty": "Orta"
+  },
+  {
+    "id": "preset-ehliyet",
+    "slug": "ehliyet-e-sinav-prova",
+    "title": "Ehliyet E-Sınav Provası",
+    "description": "Geçiş üstünlüğü, ilk yardım ve motor tekniği soruları.",
+    "categorySlug": "ehliyet",
+    "questionCount": 3,
+    "estimatedMinutes": 3,
+    "difficulty": "Kolay"
+  }
+]

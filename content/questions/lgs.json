@@ -1,0 +1,143 @@
+[
+  {
+    "id": "q-10",
+    "slug": "lgs-matematik-uslu-ifadeler-carpma-kurali",
+    "code": "LGS-MAT-108",
+    "categorySlug": "lgs",
+    "topic": "Üslü İfadeler",
+    "difficulty": "Kolay",
+    "title": "Tabanları farklı üslü ifadelerde çarpma ve sadeleştirme",
+    "prompt": "2⁵ × 4³ işleminin sonucu aşağıdakilerden hangisine eşittir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2⁸"
+      },
+      {
+        "key": "B",
+        "text": "2¹¹"
+      },
+      {
+        "key": "C",
+        "text": "2¹⁵"
+      },
+      {
+        "key": "D",
+        "text": "4⁴"
+      },
+      {
+        "key": "E",
+        "text": "8⁶"
+      }
+    ],
+    "correctKey": "B",
+    "shortAnswer": "Doğru cevap B: 2¹¹.",
+    "explanation": "Üslü ifadelerde çarpma yapabilmek için tabanları aynı hâle getirelim. 4 = 2² olduğuna göre 4³ = (2²)³ = 2⁶ olur.\n\nArtık tabanlar aynı: 2⁵ × 2⁶. Tabanlar aynıyken üsler toplanır: 5 + 6 = 11. Sonuç 2¹¹ olarak bulunur.",
+    "keyTakeaway": "Tabanları aynı yap (4 = 2²), üssün üssünde çarp ((2²)³ = 2⁶), tabanlar eşitken üsleri topla.",
+    "sourceLabel": "TümSorular LGS",
+    "estimatedSeconds": 40,
+    "views": 4410,
+    "solveRate": 85,
+    "updatedAt": "2026-12-17",
+    "tags": [
+      "lgs matematik",
+      "üslü ifadeler",
+      "8 sınıf"
+    ]
+  },
+  {
+    "id": "q-11",
+    "slug": "lgs-fen-bilimleri-dna-nukleotid-eslesmesi",
+    "code": "LGS-FEN-064",
+    "categorySlug": "lgs",
+    "topic": "Fen Bilimleri",
+    "difficulty": "Kolay",
+    "title": "DNA molekülünde organik baz eşleşmesi ve nükleotid sayısı",
+    "prompt": "Toplam 400 nükleotidden oluşan çift zincirli bir DNA parçasında 80 adet Adenin (A) bazı bulunduğuna göre Guanin (G) bazı sayısı kaçtır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "80"
+      },
+      {
+        "key": "B",
+        "text": "100"
+      },
+      {
+        "key": "C",
+        "text": "120"
+      },
+      {
+        "key": "D",
+        "text": "160"
+      },
+      {
+        "key": "E",
+        "text": "240"
+      }
+    ],
+    "correctKey": "C",
+    "shortAnswer": "Doğru cevap C: 120 adet Guanin bazı vardır.",
+    "explanation": "DNA'da Adenin (A) sayısı Timin (T) sayısına, Guanin (G) sayısı ise Sitozin (C) sayısına eşittir.\n\nAdenin = 80 ise Timin = 80 olur. A + T = 160 nükleotid.\nGeriye kalan nükleotidler G ve C'dir: 400 − 160 = 240.\nG = C olduğundan Guanin sayısı 240 / 2 = 120'dir.",
+    "keyTakeaway": "Kısa yol: Çift zincirli DNA'da A + G her zaman toplam nükleotid sayısının yarısıdır (400 / 2 = 200 → 200 − 80 = 120).",
+    "sourceLabel": "TümSorular Fen",
+    "estimatedSeconds": 45,
+    "views": 3020,
+    "solveRate": 82,
+    "updatedAt": "2026-12-11",
+    "tags": [
+      "lgs fen",
+      "dna",
+      "nükleotid",
+      "genetik"
+    ]
+  },
+  {
+    "id": "q-12",
+    "slug": "lgs-sozel-mantik-siralama-problemi",
+    "code": "LGS-TR-205",
+    "categorySlug": "lgs",
+    "topic": "Sözel Mantık",
+    "difficulty": "Orta",
+    "title": "Dört kişinin yarışma sıralaması sözel mantık sorusu",
+    "passage": "Bir bilgi yarışmasına katılan Ayşe, Burak, Can ve Deniz'in sıralamasıyla ilgili şunlar bilinmektedir:\n• Burak birinci veya sonuncu olmamıştır.\n• Can, Ayşe'nin hemen önündedir.\n• Deniz yarışmayı dördüncü sırada tamamlamıştır.",
+    "prompt": "Buna göre yarışmayı ikinci sırada tamamlayan kişi kimdir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ayşe"
+      },
+      {
+        "key": "B",
+        "text": "Burak"
+      },
+      {
+        "key": "C",
+        "text": "Can"
+      },
+      {
+        "key": "D",
+        "text": "Deniz"
+      },
+      {
+        "key": "E",
+        "text": "Kesin olarak belirlenemez"
+      }
+    ],
+    "correctKey": "A",
+    "shortAnswer": "Doğru cevap A: İkinci sırada Ayşe vardır.",
+    "explanation": "Deniz'in yeri kesin: 4. sıra.\nGeriye 1, 2 ve 3. sıralar kalıyor.\n'Can, Ayşe'nin hemen önündedir.' bilgisi (Can, Ayşe) ikilisinin yan yana olduğunu gösterir. Olası yerler (1-2) veya (2-3) şeklindedir.\n'Burak birinci olmamıştır.' bilgisinden Burak 1. olamaz; eğer (Can, Ayşe) 2-3 olsaydı Burak'a 1. sıra kalırdı. O hâlde (Can, Ayşe) mutlaka 1-2'dir ve Burak 3. sıradadır.\nKesin sıra: 1. Can, 2. Ayşe, 3. Burak, 4. Deniz.",
+    "keyTakeaway": "Sözel mantıkta önce kesin yerleşen bilgiyi (Deniz = 4), ardından bitişik ikili blokları tabloya yerleştirin.",
+    "sourceLabel": "TümSorular Sözel Mantık",
+    "estimatedSeconds": 75,
+    "views": 2890,
+    "solveRate": 71,
+    "updatedAt": "2026-12-12",
+    "tags": [
+      "lgs türkçe",
+      "sözel mantık",
+      "sıralama",
+      "akıl yürütme"
+    ]
+  }
+]

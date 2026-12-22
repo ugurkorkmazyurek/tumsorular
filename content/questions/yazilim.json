@@ -1,0 +1,143 @@
+[
+  {
+    "id": "q-16",
+    "slug": "yazilim-http-durum-kodlari-401-ve-403-farki",
+    "code": "YAZ-WEB-019",
+    "categorySlug": "yazilim",
+    "topic": "Web & HTTP",
+    "difficulty": "Kolay",
+    "title": "HTTP 401 Unauthorized ile 403 Forbidden arasındaki temel fark",
+    "prompt": "Bir REST API'de kullanıcının kimliği doğrulanmış (giriş yapmış) ancak talep ettiği yönetim paneline erişim yetkisi yoksa hangi HTTP durum kodu döndürülmelidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "400 Bad Request"
+      },
+      {
+        "key": "B",
+        "text": "401 Unauthorized"
+      },
+      {
+        "key": "C",
+        "text": "403 Forbidden"
+      },
+      {
+        "key": "D",
+        "text": "404 Not Found"
+      },
+      {
+        "key": "E",
+        "text": "429 Too Many Requests"
+      }
+    ],
+    "correctKey": "C",
+    "shortAnswer": "Doğru cevap C: 403 Forbidden.",
+    "explanation": "HTTP 401 (Unauthorized), kimlik doğrulamanın eksik veya geçersiz olduğunu belirtir ('Sen kimsin?'). HTTP 403 (Forbidden) ise sunucunun istemciyi tanıdığını ancak istenen kaynağa erişim izni olmadığını ifade eder ('Kim olduğunu biliyorum ama bu kaynağa giremezsin').",
+    "keyTakeaway": "401 = Kimlik doğrulanmadı (Authentication) · 403 = Yetki yetersiz (Authorization).",
+    "sourceLabel": "TümSorular Yazılım",
+    "estimatedSeconds": 30,
+    "views": 5640,
+    "solveRate": 87,
+    "updatedAt": "2026-12-19",
+    "tags": [
+      "http durum kodları",
+      "401 vs 403",
+      "rest api",
+      "web geliştirme"
+    ]
+  },
+  {
+    "id": "q-17",
+    "slug": "yazilim-sql-where-ile-having-arasindaki-fark",
+    "code": "YAZ-SQL-044",
+    "categorySlug": "yazilim",
+    "topic": "SQL",
+    "difficulty": "Orta",
+    "title": "SQL sorgularında GROUP BY sonrası toplama koşulu hangi ifadeyle yazılır?",
+    "prompt": "Sipariş sayısı 5'ten fazla olan müşterileri listelemek için GROUP BY ile gruplanmış sonuçlar üzerinde filtreleme yapmak üzere hangi SQL yan tümcesi kullanılır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "WHERE COUNT(*) > 5"
+      },
+      {
+        "key": "B",
+        "text": "HAVING COUNT(*) > 5"
+      },
+      {
+        "key": "C",
+        "text": "ORDER BY COUNT(*) > 5"
+      },
+      {
+        "key": "D",
+        "text": "DISTINCT COUNT(*) > 5"
+      },
+      {
+        "key": "E",
+        "text": "LIMIT COUNT(*) > 5"
+      }
+    ],
+    "correctKey": "B",
+    "shortAnswer": "Doğru cevap B: HAVING COUNT(*) > 5.",
+    "explanation": "SQL'de WHERE ifadesi satırları gruplamadan önce filtreler ve içinde COUNT, SUM, AVG gibi toplama (aggregate) fonksiyonları kullanılamaz. GROUP BY ile oluşturulan grupları filtrelemek için HAVING ifadesi kullanılır.",
+    "keyTakeaway": "WHERE → gruplamadan önce satır filtresi · HAVING → gruplamadan sonra özet/grup filtresi.",
+    "sourceLabel": "TümSorular SQL",
+    "estimatedSeconds": 35,
+    "views": 3780,
+    "solveRate": 79,
+    "updatedAt": "2026-12-14",
+    "tags": [
+      "sql",
+      "having vs where",
+      "group by",
+      "veri tabanı"
+    ]
+  },
+  {
+    "id": "q-18",
+    "slug": "yazilim-algoritma-ikili-arama-zaman-karmasikligi",
+    "code": "YAZ-ALG-077",
+    "categorySlug": "yazilim",
+    "topic": "Algoritma",
+    "difficulty": "Orta",
+    "title": "Sıralı dizide ikili arama (Binary Search) zaman karmaşıklığı",
+    "prompt": "1.000.000 elemanlı sıralı bir dizide Binary Search (ikili arama) algoritması en kötü durumda (worst case) yaklaşık en fazla kaç karşılaştırma yapar?",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "100"
+      },
+      {
+        "key": "D",
+        "text": "1.000"
+      },
+      {
+        "key": "E",
+        "text": "500.000"
+      }
+    ],
+    "correctKey": "B",
+    "shortAnswer": "Doğru cevap B: Yaklaşık 20 karşılaştırma (O(log₂ n)).",
+    "explanation": "Binary Search her adımda arama aralığını yarıya böler; bu yüzden zaman karmaşıklığı O(log₂ n) olarak ifade edilir. 2¹⁰ = 1.024 ve 2²⁰ = 1.048.576 olduğundan, 1 milyon elemanlık sıralı bir dizide hedef eleman en fazla 20 adımda bulunur.",
+    "keyTakeaway": "Her adımda yarıya bölen yapı = logaritmik hız: 2²⁰ ≈ 1 milyon → en fazla 20 adım.",
+    "sourceLabel": "TümSorular Algoritma",
+    "estimatedSeconds": 45,
+    "views": 3260,
+    "solveRate": 72,
+    "updatedAt": "2026-12-18",
+    "tags": [
+      "algoritma",
+      "binary search",
+      "big o",
+      "zaman karmaşıklığı"
+    ]
+  }
+]

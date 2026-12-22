@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "tyt-yks",
+    "name": "TYT & YKS",
+    "shortName": "TYT/YKS",
+    "description": "Paragraf, dil bilgisi, temel matematik ve problem soruları.",
+    "seoDescription": "TYT ve YKS sınavlarına yönelik özenle hazırlanmış Türkçe paragraf, yazım kuralları, temel matematik ve problem soruları. Her soru için adım adım anlaşılır çözüm ve kısa konu özeti bulunur.",
+    "icon": "graduation",
+    "totalDisplayCount": 3420,
+    "topics": [
+      "Paragraf",
+      "Yazım Kuralları",
+      "Problemler",
+      "Temel Matematik"
+    ],
+    "avgMinutes": 12,
+    "accentLabel": "Üniversite Sınavı"
+  },
+  {
+    "slug": "kpss",
+    "name": "KPSS",
+    "shortName": "KPSS",
+    "description": "Tarih, coğrafya, vatandaşlık ve güncel bilgi soruları.",
+    "seoDescription": "KPSS lisans, ön lisans ve ortaöğretim adayları için çözümlü tarih, Türkiye coğrafyası, anayasa ve vatandaşlık soruları. Kısa notlarla kalıcı öğrenme sağlar.",
+    "icon": "landmark",
+    "totalDisplayCount": 2890,
+    "topics": [
+      "İnkılap Tarihi",
+      "Coğrafya",
+      "Vatandaşlık",
+      "Anayasa"
+    ],
+    "avgMinutes": 10,
+    "accentLabel": "Kamu Sınavı"
+  },
+  {
+    "slug": "ehliyet",
+    "name": "Ehliyet (E-Sınav)",
+    "shortName": "Ehliyet",
+    "description": "Trafik kuralları, ilk yardım, motor ve trafik adabı.",
+    "seoDescription": "Güncel müfredata uygun ehliyet e-sınav soruları ve açıklamalı cevapları. Trafik levhaları, geçiş üstünlüğü, ilk yardım ve araç tekniği konularını hızlıca pekiştirin.",
+    "icon": "car",
+    "totalDisplayCount": 1640,
+    "topics": [
+      "Trafik Kuralları",
+      "İlk Yardım",
+      "Araç Tekniği",
+      "Trafik Adabı"
+    ],
+    "avgMinutes": 8,
+    "accentLabel": "Sürücü Belgesi"
+  },
+  {
+    "slug": "lgs",
+    "name": "LGS",
+    "shortName": "LGS",
+    "description": "Yeni nesil sözel mantık, fen bilimleri ve matematik.",
+    "seoDescription": "8. sınıf LGS öğrencileri için sade, dikkat dağıtmayan formatta çözümlü Türkçe, matematik ve fen bilimleri soruları. Her çözümde temel kural ayrıca özetlenir.",
+    "icon": "book",
+    "totalDisplayCount": 1980,
+    "topics": [
+      "Sözel Mantık",
+      "Fen Bilimleri",
+      "Üslü İfadeler",
+      "Anlam Bilgisi"
+    ],
+    "avgMinutes": 10,
+    "accentLabel": "Lise Geçiş"
+  },
+  {
+    "slug": "ingilizce",
+    "name": "İngilizce (YDS / YÖKDİL)",
+    "shortName": "İngilizce",
+    "description": "Kelime bilgisi, dil bilgisi, zamanlar ve cümle tamamlama.",
+    "seoDescription": "YDS, YÖKDİL ve genel İngilizce seviyesini geliştirmek isteyenler için Türkçe açıklamalı dil bilgisi, preposition, tense ve kelime soruları.",
+    "icon": "globe",
+    "totalDisplayCount": 1470,
+    "topics": [
+      "Zamanlar (Tenses)",
+      "Bağlaçlar",
+      "Kelime Bilgisi",
+      "Edatlar"
+    ],
+    "avgMinutes": 9,
+    "accentLabel": "Yabancı Dil"
+  },
+  {
+    "slug": "yazilim",
+    "name": "Yazılım & Teknoloji",
+    "shortName": "Yazılım",
+    "description": "Algoritma, web geliştirme, veri tabanı ve bilgisayar ağları.",
+    "seoDescription": "Teknik mülakatlara ve bilgisayar bilimleri sınavlarına hazırlananlar için çözümlü SQL, HTTP, algoritma, Git ve modern web geliştirme soruları.",
+    "icon": "code",
+    "totalDisplayCount": 1020,
+    "topics": [
+      "Algoritma",
+      "Web & HTTP",
+      "SQL",
+      "Veri Yapıları"
+    ],
+    "avgMinutes": 8,
+    "accentLabel": "Teknik Hazırlık"
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "q-04",
+    "slug": "kpss-inkilap-tarihi-tbmm-acilma-tarihi-ve-onemi",
+    "code": "KPSS-TRH-052",
+    "categorySlug": "kpss",
+    "topic": "İnkılap Tarihi",
+    "difficulty": "Kolay",
+    "title": "Birinci TBMM'nin olağanüstü yetkilerle toplanmasının temel amacı",
+    "prompt": "23 Nisan 1920'de açılan Birinci TBMM'nin yasama, yürütme ve yargı yetkilerini kendi bünyesinde toplaması (güçler birliği ilkesi) öncelikle aşağıdakilerden hangisini amaçlamıştır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Çok partili siyasal hayata hemen geçmeyi"
+      },
+      {
+        "key": "B",
+        "text": "Hızlı karar alıp uygulayarak Millî Mücadele'yi etkin yönetmeyi"
+      },
+      {
+        "key": "C",
+        "text": "Saltanat yönetimini güçlendirmeyi"
+      },
+      {
+        "key": "D",
+        "text": "Yabancı devletlerden mali destek sağlamayı"
+      },
+      {
+        "key": "E",
+        "text": "Yargı bağımsızlığını tamamen kaldırmayı"
+      }
+    ],
+    "correctKey": "B",
+    "shortAnswer": "Doğru cevap B: Olağanüstü savaş koşullarında hızlı karar alabilmek.",
+    "explanation": "Birinci TBMM olağanüstü savaş koşullarında görev yapmıştır. Güçler ayrılığı karar süreçlerini uzatabileceğinden, yasama ve yürütme (ve İstiklal Mahkemeleri aracılığıyla yargı) yetkileri Meclis'te toplanmıştır. Temel amaç, ülkeyi işgalden kurtarmaya yönelik kararların gecikmeden alınıp uygulanabilmesidir.",
+    "keyTakeaway": "1. TBMM'de güçler birliği demokratik bir ideal olarak değil, savaş döneminin zorunlu pratik ihtiyacı olarak benimsenmiştir.",
+    "sourceLabel": "TümSorular Tarih",
+    "estimatedSeconds": 45,
+    "views": 3890,
+    "solveRate": 81,
+    "updatedAt": "2026-12-09",
+    "tags": [
+      "kpss tarih",
+      "tbmm",
+      "güçler birliği",
+      "inkılap tarihi"
+    ]
+  },
+  {
+    "id": "q-05",
+    "slug": "kpss-cografya-turkiyede-akarsularin-genel-ozellikleri",
+    "code": "KPSS-COG-119",
+    "categorySlug": "kpss",
+    "topic": "Coğrafya",
+    "difficulty": "Orta",
+    "title": "Türkiye akarsularının denge profiline ulaşmamasının temel sonucu",
+    "prompt": "Türkiye'deki akarsuların genel olarak denge profiline ulaşmamış olması ve dar-derin vadiler içinde akması aşağıdakilerden hangisine doğrudan neden olur?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tamamının düzenli rejime sahip olmasına"
+      },
+      {
+        "key": "B",
+        "text": "Üzerlerinde ulaşıma oldukça elverişli olmalarına"
+      },
+      {
+        "key": "C",
+        "text": "Akış hızlarının ve hidroelektrik potansiyellerinin yüksek olmasına"
+      },
+      {
+        "key": "D",
+        "text": "Sadece kar sularıyla beslenmelerine"
+      },
+      {
+        "key": "E",
+        "text": "Yatak eğimlerinin her yerde aynı olmasına"
+      }
+    ],
+    "correctKey": "C",
+    "shortAnswer": "Doğru cevap C: Yüksek akış hızı ve hidroelektrik enerji potansiyeli.",
+    "explanation": "Türkiye genç oluşumlu ve ortalama yükseltisi fazla bir ülkedir. Bu nedenle akarsu yatak eğimleri yüksektir ve akarsular henüz denge profiline ulaşmamıştır. Yatak eğiminin fazla olması akış hızını, aşındırma gücünü ve hidroelektrik (su gücü) enerji potansiyelini artırırken ulaşım imkânını sınırlar.",
+    "keyTakeaway": "Genç ve engebeli arazi → yüksek eğim → hızlı akış → yüksek hidroelektrik potansiyel, düşük ulaşım elverişliliği.",
+    "sourceLabel": "TümSorular Coğrafya",
+    "estimatedSeconds": 50,
+    "views": 2510,
+    "solveRate": 76,
+    "updatedAt": "2026-12-11",
+    "tags": [
+      "kpss coğrafya",
+      "akarsular",
+      "denge profili",
+      "hidroelektrik"
+    ]
+  },
+  {
+    "id": "q-06",
+    "slug": "kpss-vatandaslik-1982-anayasasi-temel-haklar-ve-odevler",
+    "code": "KPSS-VAT-087",
+    "categorySlug": "kpss",
+    "topic": "Anayasa",
+    "difficulty": "Zor",
+    "title": "1982 Anayasası'na göre olağan dönemde temel hakların sınırlandırılması",
+    "prompt": "1982 Anayasası'na göre olağan dönemlerde temel hak ve hürriyetlerin sınırlandırılması ile ilgili aşağıdakilerden hangisi söylenemez?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sadece kanunla yapılabilir."
+      },
+      {
+        "key": "B",
+        "text": "Hakların özüne dokunulamaz."
+      },
+      {
+        "key": "C",
+        "text": "Ölçülülük ilkesine aykırı olamaz."
+      },
+      {
+        "key": "D",
+        "text": "Cumhurbaşkanlığı kararnamesi ile doğrudan sınırlandırılabilir."
+      },
+      {
+        "key": "E",
+        "text": "Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olmalıdır."
+      }
+    ],
+    "correctKey": "D",
+    "shortAnswer": "Doğru cevap D: Temel haklar olağan dönemde Cumhurbaşkanlığı kararnamesiyle sınırlandırılamaz.",
+    "explanation": "1982 Anayasası'nın 13. maddesine göre temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir. Ayrıca bu sınırlamalar Anayasanın sözüne ve ruhuna, demokratik toplum düzeninin ve laik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz.",
+    "keyTakeaway": "Anayasa m.13'ün anahtar kuralı: Olağan dönemde temel hak sınırlaması mutlaka KANUNLA yapılır.",
+    "sourceLabel": "TümSorular Vatandaşlık",
+    "estimatedSeconds": 55,
+    "views": 3410,
+    "solveRate": 63,
+    "updatedAt": "2026-12-15",
+    "tags": [
+      "kpss vatandaşlık",
+      "1982 anayasası",
+      "temel haklar",
+      "madde 13"
+    ]
+  }
+]

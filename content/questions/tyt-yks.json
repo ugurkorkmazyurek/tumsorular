@@ -1,0 +1,144 @@
+[
+  {
+    "id": "q-01",
+    "slug": "tyt-yazim-kurallari-de-da-baglaci-hangisinde-yanlis",
+    "code": "TYT-TR-104",
+    "categorySlug": "tyt-yks",
+    "topic": "Yazım Kuralları",
+    "difficulty": "Kolay",
+    "title": "Aşağıdaki cümlelerin hangisinde 'de / da' bağlacının yazımı yanlıştır?",
+    "prompt": "Aşağıdaki cümlelerin hangisinde 'de / da' yazımıyla ilgili bir yanlışlık yapılmıştır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bu kitabı hafta sonu ben de okumayı düşünüyorum."
+      },
+      {
+        "key": "B",
+        "text": "Masaüstündeki notlar da toplantıya götürülecek."
+      },
+      {
+        "key": "C",
+        "text": "Sınavda beklediğinden yüksek bir puan almış."
+      },
+      {
+        "key": "D",
+        "text": "İstersen yarın sabahki yürüyüşe sende katılabilirsin."
+      },
+      {
+        "key": "E",
+        "text": "Evde kalan tüm eksikleri akşam üzeri tamamladık."
+      }
+    ],
+    "correctKey": "D",
+    "shortAnswer": "D seçeneğinde 'sende' sözcüğü 'sen de' şeklinde ayrı yazılmalıdır.",
+    "explanation": "Türkçede bağlaç olan 'de / da' her zaman kendinden önceki sözcükten ayrı yazılır ve cümleden çıkarıldığında cümlenin temel anlamında büyük bir bozulma olmaz. D seçeneğinde 'İstersen yarın sabahki yürüyüşe sen katılabilirsin.' denildiğinde cümle anlamlı kalır; dolayısıyla buradaki 'de' bağlaçtır ve 'sen de' biçiminde ayrı yazılmalıdır. Diğer seçeneklerde bağlaç ve bulunma durumu eki (-de/-da) doğru kullanılmıştır.",
+    "keyTakeaway": "Sözcüğü çıkarıp cümleyi oku: Anlam bozulmuyorsa bağlaçtır (ayrı yazılır), bozuluyorsa bulunma ekidir (bitişik yazılır).",
+    "sourceLabel": "TümSorular Editör Kurulu",
+    "estimatedSeconds": 45,
+    "views": 4280,
+    "solveRate": 78,
+    "updatedAt": "2026-12-10",
+    "tags": [
+      "yazım kuralları",
+      "de da bağlacı",
+      "tyt türkçe",
+      "dil bilgisi"
+    ]
+  },
+  {
+    "id": "q-02",
+    "slug": "tyt-problemler-yuzde-indirim-satis-fiyati-sorusu",
+    "code": "TYT-MT-218",
+    "categorySlug": "tyt-yks",
+    "topic": "Problemler",
+    "difficulty": "Orta",
+    "title": "Yüzde 20 indirim ve ardından yüzde 10 zam yapılan ürünün son fiyatı",
+    "prompt": "Etiket fiyatı 500 TL olan bir çalışma lambasına önce %20 indirim yapılıyor. Bir hafta sonra indirimli fiyat üzerinden %10 zam uygulanıyor. Lambanın son satış fiyatı kaç TL olur?",
+    "options": [
+      {
+        "key": "A",
+        "text": "420"
+      },
+      {
+        "key": "B",
+        "text": "440"
+      },
+      {
+        "key": "C",
+        "text": "450"
+      },
+      {
+        "key": "D",
+        "text": "460"
+      },
+      {
+        "key": "E",
+        "text": "480"
+      }
+    ],
+    "correctKey": "B",
+    "shortAnswer": "Son satış fiyatı 440 TL olur.",
+    "explanation": "İlk adım: 500 TL üzerinden %20 indirim hesaplanır. 500 × 0,20 = 100 TL indirim yapılır; yeni fiyat 500 − 100 = 400 TL olur.\n\nİkinci adım: Zam, etiket fiyatı üzerinden değil indirimli fiyat (400 TL) üzerinden uygulanır. 400 × 0,10 = 40 TL artış eklenir; son fiyat 400 + 40 = 440 TL olarak bulunur.",
+    "keyTakeaway": "Ardışık yüzdeleri doğrudan toplama veya çıkarma yapmayın; her oranı bir önceki adımda oluşan yeni değer üzerinden hesaplayın.",
+    "sourceLabel": "TümSorular Matematik",
+    "estimatedSeconds": 60,
+    "views": 3190,
+    "solveRate": 69,
+    "updatedAt": "2026-12-12",
+    "tags": [
+      "yüzde problemleri",
+      "tyt matematik",
+      "indirim zam",
+      "oran orantı"
+    ]
+  },
+  {
+    "id": "q-03",
+    "slug": "tyt-paragraf-ana-dusunce-okuma-aliskanligi",
+    "code": "TYT-TR-309",
+    "categorySlug": "tyt-yks",
+    "topic": "Paragraf",
+    "difficulty": "Orta",
+    "title": "Paragrafta vurgulanmak istenen ana düşünce sorusu",
+    "passage": "Birçok okur, bir yılda kaç kitap bitirdiğini bir başarı ölçütü gibi görür. Oysa hızla çevrilen sayfalar her zaman kalıcı bir birikim bırakmaz. Yavaş okuyan, altını çizip üzerine düşünen ve okuduğunu kendi deneyimleriyle ilişkilendiren biri, daha az kitapla bile zihninde çok daha sağlam bir dünya kurabilir.",
+    "prompt": "Bu parçada asıl vurgulanmak istenen düşünce aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yılda çok kitap okumak kişinin söz varlığını hızla genişletir."
+      },
+      {
+        "key": "B",
+        "text": "Okumada asıl önemli olan nicelikten çok nitelikli ve sindirerek okumaktır."
+      },
+      {
+        "key": "C",
+        "text": "Altı çizilmeden okunan kitapların hiçbir faydası yoktur."
+      },
+      {
+        "key": "D",
+        "text": "Sadece edebî eserler insanın düşünce dünyasını geliştirir."
+      },
+      {
+        "key": "E",
+        "text": "Hızlı okuma teknikleri modern çağda zorunlu hâle gelmiştir."
+      }
+    ],
+    "correctKey": "B",
+    "shortAnswer": "Doğru cevap B: Okumada önemli olan nicelik değil niteliktir.",
+    "explanation": "Parçanın ilk cümlesinde 'kaç kitap bitirdiğini' ölçüt sayma alışkanlığı eleştiriliyor. Sonraki cümlelerde ise 'yavaş okuyan, üzerine düşünen ve ilişkilendiren' okurun daha az kitapla daha sağlam bir birikim oluşturduğu belirtiliyor. Bu nedenle ana düşünce, okumada sayıdan (nicelik) ziyade anlama derinliğinin (nitelik) değerli olduğudur.",
+    "keyTakeaway": "Ana düşünce sorularında 'oysa, ancak, aslında' gibi bağlaçlardan sonra gelen yargı çoğunlukla yazarın asıl mesajını taşır.",
+    "sourceLabel": "TümSorular Türkçe",
+    "estimatedSeconds": 70,
+    "views": 2740,
+    "solveRate": 84,
+    "updatedAt": "2026-12-14",
+    "tags": [
+      "paragraf",
+      "ana düşünce",
+      "tyt türkçe",
+      "okuduğunu anlama"
+    ]
+  }
+]

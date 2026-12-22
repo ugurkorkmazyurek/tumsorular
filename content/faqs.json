@@ -1,0 +1,18 @@
+[
+  {
+    "question": "TümSorular üzerindeki sorular ve çözümler ücretsiz mi?",
+    "answer": "Evet. Tüm soru sayfaları, adım adım çözümler ve etkileşimli test modu tamamen ücretsiz ve üyeliksiz olarak kullanılabilir."
+  },
+  {
+    "question": "Çözümleri hemen görebilir miyim yoksa önce kendim mi denemeliyim?",
+    "answer": "Her soru sayfasında önce şıkları seçerek kendinizi deneyebilirsiniz. İsterseniz tek tıkla 'Çözümü Göster' seçeneğini kullanarak cevabı ve kısa konu notunu doğrudan okuyabilirsiniz."
+  },
+  {
+    "question": "Arama motorları ve sosyal medya paylaşımları için nasıl optimize edildi?",
+    "answer": "Her kategori ve tekil soru sayfası; özel meta başlık, canonical bağlantı, QAPage/BreadcrumbList/FAQPage yapılandırılmış verileri (JSON-LD) ve otomatik üretilen Open Graph görselleriyle hazırlanır."
+  },
+  {
+    "question": "Soru çözerken ilerlemem ve kaydettiğim sorular saklanır mı?",
+    "answer": "Kaydettiğiniz sorular ve çözdüğünüz test sonuçları tarayıcınızın yerel belleğinde güvenle saklanır; aynı cihazdan döndüğünüzde kaldığınız yerden devam edebilirsiniz."
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "q-13",
+    "slug": "ingilizce-yds-baglaclar-although-despite-farki",
+    "code": "ING-GRM-031",
+    "categorySlug": "ingilizce",
+    "topic": "Bağlaçlar",
+    "difficulty": "Kolay",
+    "title": "İngilizce zıtlık bağlaçları: 'Although' ve 'Despite' kullanımı",
+    "prompt": "_______ the heavy rain, the team continued working outdoors until sunset. Boşluğa gelecek en uygun ifade hangisidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Although"
+      },
+      {
+        "key": "B",
+        "text": "Because"
+      },
+      {
+        "key": "C",
+        "text": "Despite"
+      },
+      {
+        "key": "D",
+        "text": "However"
+      },
+      {
+        "key": "E",
+        "text": "While"
+      }
+    ],
+    "correctKey": "C",
+    "shortAnswer": "Doğru cevap C: Despite (ardından isim öbeği gelir).",
+    "explanation": "Boşluktan sonra tam bir cümle (özne + fiil) değil, 'the heavy rain' şeklinde bir isim öbeği (noun phrase) gelmiştir. Anlam olarak 'yoğun yağmura rağmen' zıtlığı kurulmalıdır. 'Although' ve 'While' ardından tam cümle isterken, 'Despite' (veya 'In spite of') doğrudan isim öbeği ile kullanılır.",
+    "keyTakeaway": "Although + SVO (tam cümle) · Despite / In spite of + isim öbeği (noun / gerund).",
+    "sourceLabel": "TümSorular İngilizce",
+    "estimatedSeconds": 30,
+    "views": 4950,
+    "solveRate": 86,
+    "updatedAt": "2026-12-18",
+    "tags": [
+      "yds",
+      "yökdil",
+      "bağlaçlar",
+      "although despite"
+    ]
+  },
+  {
+    "id": "q-14",
+    "slug": "ingilizce-yds-zamanlar-present-perfect-since-kurali",
+    "code": "ING-TNS-094",
+    "categorySlug": "ingilizce",
+    "topic": "Zamanlar (Tenses)",
+    "difficulty": "Orta",
+    "title": "Present Perfect Tense ile 'since' zaman uyumu",
+    "prompt": "Our research group _______ in this laboratory since the new facility opened in 2021.",
+    "options": [
+      {
+        "key": "A",
+        "text": "works"
+      },
+      {
+        "key": "B",
+        "text": "worked"
+      },
+      {
+        "key": "C",
+        "text": "has been working"
+      },
+      {
+        "key": "D",
+        "text": "will work"
+      },
+      {
+        "key": "E",
+        "text": "had worked"
+      }
+    ],
+    "correctKey": "C",
+    "shortAnswer": "Doğru cevap C: has been working.",
+    "explanation": "Cümlede 'since + Simple Past' (2021'de açıldığından beri) yapısı vardır. Geçmişte başlayıp günümüzde hâlâ devam eden eylemlerde 'Present Perfect Continuous' (has/have been V-ing) veya 'Present Perfect' tercih edilir. Bu nedenle en doğru zaman çekimi 'has been working' olur.",
+    "keyTakeaway": "Since + Past Simple (başlangıç noktası) → ana cümlede Present Perfect / Present Perfect Continuous.",
+    "sourceLabel": "TümSorular İngilizce",
+    "estimatedSeconds": 35,
+    "views": 2630,
+    "solveRate": 74,
+    "updatedAt": "2026-12-15",
+    "tags": [
+      "ingilizce tenses",
+      "present perfect",
+      "since",
+      "yds"
+    ]
+  },
+  {
+    "id": "q-15",
+    "slug": "ingilizce-kelime-bilgisi-academic-verb-mitigate",
+    "code": "ING-VOC-142",
+    "categorySlug": "ingilizce",
+    "topic": "Kelime Bilgisi",
+    "difficulty": "Zor",
+    "title": "Akademik İngilizcede 'mitigate' fiilinin en yakın anlamı",
+    "prompt": "The city planted thousands of trees to mitigate the effects of urban heat during summer. Cümlede altı çizili 'mitigate' kelimesine en yakın Türkçe karşılık hangisidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "hızlandırmak"
+      },
+      {
+        "key": "B",
+        "text": "hafifletmek / azaltmak"
+      },
+      {
+        "key": "C",
+        "text": "ertelemek"
+      },
+      {
+        "key": "D",
+        "text": "gizlemek"
+      },
+      {
+        "key": "E",
+        "text": "çoğaltmak"
+      }
+    ],
+    "correctKey": "B",
+    "shortAnswer": "Doğru cevap B: hafifletmek / azaltmak.",
+    "explanation": "'Mitigate' fiili özellikle olumsuz bir durumun, riskin veya etkinin şiddetini azaltmak, hafifletmek anlamında kullanılır (eş anlamlıları: alleviate, ease, reduce). Cümlede şehir içi sıcaklığın olumsuz etkilerini hafifletmek için ağaç dikildiğinden bahsedilmektedir.",
+    "keyTakeaway": "Akademik eş anlamlı grubu: mitigate = alleviate = reduce the severity of (olumsuz etkiyi azaltmak).",
+    "sourceLabel": "TümSorular Kelime",
+    "estimatedSeconds": 35,
+    "views": 1940,
+    "solveRate": 67,
+    "updatedAt": "2026-12-13",
+    "tags": [
+      "yds kelime",
+      "mitigate",
+      "yökdil",
+      "akademik ingilizce"
+    ]
+  }
+]

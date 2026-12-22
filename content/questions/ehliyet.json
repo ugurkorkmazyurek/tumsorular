@@ -1,0 +1,143 @@
+[
+  {
+    "id": "q-07",
+    "slug": "ehliyet-kavsaklarda-gecis-ustunlugu-siralamasi",
+    "code": "EHL-TRF-014",
+    "categorySlug": "ehliyet",
+    "topic": "Trafik Kuralları",
+    "difficulty": "Kolay",
+    "title": "Kontrolsüz kavşakta geçiş üstünlüğü sıralaması nasıldır?",
+    "prompt": "Aşağıdaki araçların görev hâlinde karşılaşmaları durumunda ilk geçiş hakkı sırasıyla hangisine aittir? (1) Polis aracı, (2) Ambulans, (3) İtfaiye aracı",
+    "options": [
+      {
+        "key": "A",
+        "text": "Polis → İtfaiye → Ambulans"
+      },
+      {
+        "key": "B",
+        "text": "Ambulans → İtfaiye → Polis"
+      },
+      {
+        "key": "C",
+        "text": "İtfaiye → Ambulans → Polis"
+      },
+      {
+        "key": "D",
+        "text": "Ambulans → Polis → İtfaiye"
+      },
+      {
+        "key": "E",
+        "text": "Sağdan gelen araca aittir"
+      }
+    ],
+    "correctKey": "B",
+    "shortAnswer": "Doğru sıra: Ambulans → İtfaiye → Polis.",
+    "explanation": "Görev hâlinde olan geçiş üstünlüğüne sahip araçların karşılaşmasında sıralama şöyledir: 1) Yaralı veya acil hasta taşıyan araçlar (Ambulans / organ nakil), 2) İtfaiye ve orman yangını ile mücadele araçları, 3) Zabıta/polis/jandarma gibi güvenlik araçları, 4) Sivil savunma araçları. Bu yüzden doğru sıralama 2-3-1 yani Ambulans → İtfaiye → Polis şeklindedir.",
+    "keyTakeaway": "Öncelik her zaman insan hayatındadır: Önce can (ambulans), sonra yangın (itfaiye), sonra güvenlik (polis).",
+    "sourceLabel": "TümSorular E-Sınav",
+    "estimatedSeconds": 30,
+    "views": 6820,
+    "solveRate": 88,
+    "updatedAt": "2026-12-16",
+    "tags": [
+      "ehliyet",
+      "geçiş üstünlüğü",
+      "trafik kuralları",
+      "e-sınav"
+    ]
+  },
+  {
+    "id": "q-08",
+    "slug": "ehliyet-ilk-yardim-temel-yasam-destegi-kalp-masaji",
+    "code": "EHL-ILY-071",
+    "categorySlug": "ehliyet",
+    "topic": "İlk Yardım",
+    "difficulty": "Orta",
+    "title": "Yetişkinlerde temel yaşam desteğinde göğüs basısı ve suni solunum oranı",
+    "prompt": "Yetişkin bir kazazedede temel yaşam desteği uygulanırken kalp masajı (göğüs basısı) ve suni solunum oranı kaç olmalıdır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 kalp masajı / 1 suni solunum"
+      },
+      {
+        "key": "B",
+        "text": "15 kalp masajı / 2 suni solunum"
+      },
+      {
+        "key": "C",
+        "text": "30 kalp masajı / 2 suni solunum"
+      },
+      {
+        "key": "D",
+        "text": "30 kalp masajı / 5 suni solunum"
+      },
+      {
+        "key": "E",
+        "text": "10 kalp masajı / 2 suni solunum"
+      }
+    ],
+    "correctKey": "C",
+    "shortAnswer": "Doğru cevap C: 30 göğüs basısı ve 2 suni solunum.",
+    "explanation": "Güncel ilk yardım kurallarına göre yetişkinlerde (ve çocuklarda tek kurtarıcı ile) temel yaşam desteği 30 göğüs basısı ve ardından 2 suni solunum (30:2) döngüsü şeklinde uygulanır. Göğüs kemiği yetişkinlerde yaklaşık 5 cm aşağı inecek şekilde dakikada 100 bası hızıyla uygulanmalıdır.",
+    "keyTakeaway": "Temel yaşam desteği standardı 30:2 oranıdır (30 bası, 2 nefes).",
+    "sourceLabel": "TümSorular İlk Yardım",
+    "estimatedSeconds": 35,
+    "views": 5120,
+    "solveRate": 83,
+    "updatedAt": "2026-12-13",
+    "tags": [
+      "ehliyet ilk yardım",
+      "kalp masajı",
+      "temel yaşam desteği",
+      "30 2"
+    ]
+  },
+  {
+    "id": "q-09",
+    "slug": "ehliyet-motor-hararet-gostergesi-yanarsa-ne-yapilir",
+    "code": "EHL-MTR-043",
+    "categorySlug": "ehliyet",
+    "topic": "Araç Tekniği",
+    "difficulty": "Orta",
+    "title": "Seyir hâlindeyken hararet göstergesi uyarı lambası yanarsa ne yapılmalı?",
+    "prompt": "Araç seyir hâlindeyken gösterge panelinde motor soğutma suyu hararet ikaz lambası yanarsa sürücünün ilk yapması gereken aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aracı hemen sağa çekip motoru durdurmak ve radyatör kapağını hemen açmak"
+      },
+      {
+        "key": "B",
+        "text": "Hızı artırarak motora daha fazla hava gelmesini sağlamak"
+      },
+      {
+        "key": "C",
+        "text": "Aracı güvenli bir yerde durdurup stop etmek ve motorun soğumasını beklemek"
+      },
+      {
+        "key": "D",
+        "text": "Klima sıcaklığını en soğuk ayara getirip yola devam etmek"
+      },
+      {
+        "key": "E",
+        "text": "Frene basarak yavaşlayıp yüksek devirde sürmeye devam etmek"
+      }
+    ],
+    "correctKey": "C",
+    "shortAnswer": "Doğru cevap C: Güvenli yerde durdurup motorun soğumasını beklemek.",
+    "explanation": "Hararet ikaz ışığı motorun aşırı ısındığını gösterir. Araç güvenli bir şekilde durdurularak stop edilmelidir. Motor sıcakken radyatör kapağı kesinlikle hemen açılmamalıdır; yüksek basınçlı sıcak buhar ve su ciddi yanıklara yol açabilir. Soğuduktan sonra su seviyesi kontrol edilmelidir.",
+    "keyTakeaway": "Sıcak radyatör kapağını asla hemen açma; önce güvenli duruş ve soğuma süresi.",
+    "sourceLabel": "TümSorular Motor",
+    "estimatedSeconds": 40,
+    "views": 3940,
+    "solveRate": 79,
+    "updatedAt": "2026-12-08",
+    "tags": [
+      "ehliyet motor",
+      "hararet",
+      "araç tekniği",
+      "gösterge paneli"
+    ]
+  }
+]
